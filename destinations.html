@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Sri Lanka | Destinations</title>
+  <link rel="stylesheet" href="project-style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="logo-zoom-toggle" class="logo-zoom-toggle">
+
+  <div class="logo-zoom-overlay">
+    <label for="logo-zoom-toggle" class="logo-zoom-backdrop" aria-label="Close"></label>
+
+    <div class="logo-zoom-stage">
+      <label for="logo-zoom-toggle" class="logo-zoom-close" aria-label="Close">×</label>
+      <img src="Images/web-logo-image.png" alt="Discover Sri Lanka Full Logo">
+      <p>DISCOVER SRI LANKA</p>
+    </div>
+  </div>
+
+  <!-- Shared Navigation with Round Logo -->
+  <nav class="navbar">
+    <label for="logo-zoom-toggle" class="logo" title="Click to view full logo">
+      <img src="Images/web-logo-image.png" alt="Discover Sri Lanka Logo">
+      <span>DISCOVER <b>SRI LANKA</b></span>
+    </label>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html" class="active">Destinations</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="food-culture.html">Food & Culture</a></li>
+      <li><a href="travel-tips.html">Travel Tips</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <a href="about.html" class="btn-gold">Explore Map →</a>
+  </nav>
+
+  <!-- Sub-Page Banner -->
+  <header class="sub-banner">
+    <span>5 Categories • Island Highlights</span>
+    <h1>Top Tourist Places in Sri Lanka</h1>
+    <p>Explore ancient kingdoms, misty waterfalls, golden beaches, wildlife sanctuaries, and vibrant cities organized by travel interest.</p>
+    <div style="display: flex; gap: 0.7rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem;">
+      <a href="#historical" class="btn-gold">1. Historical</a>
+      <a href="#nature" class="btn-gold">2. Nature</a>
+      <a href="#beaches" class="btn-gold">3. Beaches</a>
+      <a href="#wildlife" class="btn-gold">4. Wildlife</a>
+      <a href="#cities" class="btn-gold">5. Cities & Unique</a>
+    </div>
+  </header>
+
+  <!-- ================= 1. HISTORICAL & CULTURAL PLACES ================= -->
+  <section class="section-cream" id="historical">
+    <span class="eyebrow">Category 01</span>
+    <h2 class="heading-lg">1. Historical & Cultural Places</h2>
+    <p style="color: var(--text-muted); margin-bottom: 2.2rem; max-width: 720px;">
+      Step back over 2,500 years into Sri Lanka's royal kingdoms, sacred temples, and UNESCO World Heritage monuments.
+    </p>
+
+    <div class="cards-grid-3">
+      <div class="dest-card">
+        <img src="Images/sigirya-des.jpg" alt="Sigiriya Rock Fortress">
+        <div class="dest-card-body">
+          <span class="tag-pill">Must-Visit • Best: Jan – Apr</span>
+          <h3>1. Sigiriya Rock Fortress</h3>
+          <p>Famous Lion Rock rising 200 meters above the jungle, featuring an ancient sky palace, frescoes, mirror wall, and panoramic views.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Dambulla Cave Temple.jfif" alt="Dambulla Cave Temple">
+        <div class="dest-card-body">
+          <span class="tag-pill">UNESCO Site • Best: Jan – Apr</span>
+          <h3>2. Dambulla Cave Temple</h3>
+          <p>The largest cave temple complex in Sri Lanka, filled with ancient ceiling murals and over 150 serene Buddha statues.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/tooth-temple.jpg" alt="Temple of the Tooth">
+        <div class="dest-card-body">
+          <span class="tag-pill">Kandy • Best: Dec – Apr</span>
+          <h3>3. Temple of the Tooth</h3>
+          <p>Sri Lanka's most sacred Buddhist landmark beside Kandy Lake, housing the revered tooth relic of Lord Buddha with daily rituals.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Anuradhapura.jfif" alt="Anuradhapura">
+        <div class="dest-card-body">
+          <span class="tag-pill">Ancient Capital • Best: May – Sep</span>
+          <h3>4. Anuradhapura</h3>
+          <p>First ancient capital renowned for massive brick stupas, sacred monasteries, and the historic Jaya Sri Maha Bodhi tree.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Polonnaruwa.jfif" alt="Polonnaruwa Ancient City">
+        <div class="dest-card-body">
+          <span class="tag-pill">Royal Ruins • Best: May – Sep</span>
+          <h3>5. Polonnaruwa Ancient City</h3>
+          <p>Well-preserved medieval kingdom famous for Gal Vihara rock-carved Buddha statues, palace ruins, and irrigation tanks.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/yapahuwa.jpg" alt="Yapahuwa Rock Fortress">
+        <div class="dest-card-body">
+          <span class="tag-pill">Kurunegala • Best: Jan – Sep</span>
+          <h3>6. Yapahuwa Rock Fortress</h3>
+          <p>A 13th-century citadel set on a dramatic granite rock, known for its ornate ornamental staircase and royal history.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/dambadeniya.jpg" alt="Dambadeniya">
+        <div class="dest-card-body">
+          <span class="tag-pill">Kurunegala • Best: Jan – Sep</span>
+          <h3>7. Dambadeniya</h3>
+          <p>Former medieval capital of Sri Lanka featuring rock-temple ruins and an important chapter of island heritage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. NATURE & BEAUTIFUL SCENERY ================= -->
+  <section class="section-sand" id="nature">
+    <span class="eyebrow">Category 02</span>
+    <h2 class="heading-lg">2. Nature & Beautiful Scenery</h2>
+    <p style="color: var(--text-muted); margin-bottom: 2.2rem; max-width: 720px;">
+      Escape to the central highlands filled with tea estates, misty viewpoints, cloud forests, and cascading waterfalls.
+    </p>
+
+    <div class="cards-grid-3">
+      <div class="dest-card">
+        <img src="Images/ella.jpg" alt="Ella">
+        <div class="dest-card-body">
+          <span class="tag-pill">Hill Country • Best: Jan – May</span>
+          <h3>8. Ella</h3>
+          <p>Mountain village famous for the Nine Arch Bridge, Little Adam's Peak hikes, and lush valley views.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/nuwara-des.jpg" alt="Nuwara Eliya">
+        <div class="dest-card-body">
+          <span class="tag-pill">Little England • Best: Feb – Apr</span>
+          <h3>9. Nuwara Eliya</h3>
+          <p>Cool highland town surrounded by tea plantations, colonial architecture, Gregory Lake, and tea factory tours.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Horton Plains-des.jfif" alt="Horton Plains">
+        <div class="dest-card-body">
+          <span class="tag-pill">Cloud Forest • Best: Jan – Mar</span>
+          <h3>10. Horton Plains</h3>
+          <p>High-altitude plateau home to the dramatic cliff of World's End, Baker's Falls, and rare highland wildlife.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Ravana Falls.jfif" alt="Ravana Falls">
+        <div class="dest-card-body">
+          <span class="tag-pill">Waterfall • Best: Year-Round</span>
+          <h3>11. Ravana Falls</h3>
+          <p>Wide, popular cascading waterfall near Ella framed by rocky cliffs and linked to ancient folklore.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/diyaluma.jpg" alt="Diyaluma Falls">
+        <div class="dest-card-body">
+          <span class="tag-pill">Badulla • Best: Feb – Sep</span>
+          <h3>12. Diyaluma Falls</h3>
+          <p>One of Sri Lanka's tallest waterfalls, known for scenic cliff-edge views and natural rock pools.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/bambarakanda.jpg" alt="Bambarakanda Falls">
+        <div class="dest-card-body">
+          <span class="tag-pill">Kalupahana • Best: Jan – May</span>
+          <h3>13. Bambarakanda Falls</h3>
+          <p>Sri Lanka's tallest waterfall plunging through pine-lined hills in the Badulla district.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/knuckles.jpg" alt="Knuckles Mountain Range">
+        <div class="dest-card-body">
+          <span class="tag-pill">Matale • Best: Jan – Apr</span>
+          <h3>14. Knuckles Mountain Range</h3>
+          <p>Rugged UNESCO-listed mountain range ideal for ridge treks, misty peaks, and biodiversity.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/riverston.jpg" alt="Riverston">
+        <div class="dest-card-body">
+          <span class="tag-pill">Matale • Best: Jan – Apr</span>
+          <h3>15. Riverston</h3>
+          <p>Northern gateway to the Knuckles range offering windy viewpoints, mini World's End, and green valleys.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/ambuluwawa.jpg" alt="Ambuluwawa Tower">
+        <div class="dest-card-body">
+          <span class="tag-pill">Gampola • Best: Jan – Apr</span>
+          <h3>16. Ambuluwawa Tower</h3>
+          <p>Distinctive spiraling summit tower on a forested hill in Gampola with 360-degree mountain views.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. BEACHES & COASTAL DESTINATIONS ================= -->
+  <section class="section-ocean" id="beaches">
+    <span class="eyebrow">Category 03</span>
+    <h2 class="heading-lg">3. Beaches & Coastal Destinations</h2>
+    <p style="color: rgba(255,255,255,0.82); margin-bottom: 2.2rem; max-width: 720px;">
+      Golden palm-lined shores, turquoise waters, historic sea forts, and surf spots around the island.
+    </p>
+
+    <div class="cards-grid-3">
+      <div class="dest-card">
+        <img src="Images/mirissa.jpg" alt="Mirissa Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">South Coast • Best: Nov – Apr</span>
+          <h3>17. Mirissa Beach</h3>
+          <p>Crescent bay famous for Coconut Tree Hill, beach cafes, and seasonal whale watching tours.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Unawatuna,-des.jfif" alt="Unawatuna Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">Calm Bay • Best: Dec – Apr</span>
+          <h3>18. Unawatuna Beach</h3>
+          <p>Coral-protected golden beach ideal for swimming, turtle snorkeling, and relaxed sunsets.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/galle-des.jpg" alt="Galle Fort">
+        <div class="dest-card-body">
+          <span class="tag-pill">UNESCO Fort • Best: Dec – Apr</span>
+          <h3>19. Galle Fort</h3>
+          <p>17th-century Dutch coastal fortress with cobblestone streets, cafes, and the Galle Lighthouse.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Nilaveli-des.jfif" alt="Nilaveli Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">Trincomalee • Best: May – Sep</span>
+          <h3>20. Nilaveli Beach</h3>
+          <p>Soft white sand and clear blue water on the east coast, gateway to Pigeon Island.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="C:\Users\Wafa\OneDrive\Desktop\HNDIT\Sem-1-project\DEH-IT-2026-F-059-Discover-Sri-Lanka-Website\Images\pasikuda.jpg" alt="Pasikudah Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">Batticaloa • Best: May – Sep</span>
+          <h3>21. Pasikuda Beach</h3>
+          <p>Shallow, calm turquoise bay suited for family swimming and gentle water sports.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/arugam-bay.jpg" alt="Arugam Bay">
+        <div class="dest-card-body">
+          <span class="tag-pill">Ampara • Best: May – Sep</span>
+          <h3>22. Arugam Bay</h3>
+          <p>Internationally known surf destination with laid-back coastal vibes and reef breaks.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/hiriketiya.jpg" alt="Hiriketiya Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">Dickwella • Best: Nov – Apr</span>
+          <h3>23. Hiriketiya Beach</h3>
+          <p>Compact horseshoe cove popular with beginner-to-intermediate surfers and cafe travelers.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/tangalle.jpg" alt="Tangalle Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">Hambantota • Best: Dec – Mar</span>
+          <h3>24. Tangalle Beach</h3>
+          <p>Wide, quieter southern stretches of sand bordered by palms and rocky headlands.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/kalpitiya.jpg" alt="Kalpitiya Beach">
+        <div class="dest-card-body">
+          <span class="tag-pill">Puttalam • Best: May – Oct</span>
+          <h3>25. Kalpitiya Beach</h3>
+          <p>Peninsula famed for kite surfing, lagoon excursions, and seasonal dolphin sightings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. WILDLIFE & ADVENTURE ================= -->
+  <section class="section-cream" id="wildlife">
+    <span class="eyebrow">Category 04</span>
+    <h2 class="heading-lg">4. Wildlife & Adventure</h2>
+    <p style="color: var(--text-muted); margin-bottom: 2.2rem; max-width: 720px;">
+      Encounter elephants, leopards, and rainforest birds across Sri Lanka's national parks and reserves.
+    </p>
+
+    <div class="cards-grid-3">
+      <div class="dest-card">
+        <img src="Images/Yala-home.jpg" alt="Yala National Park">
+        <div class="dest-card-body">
+          <span class="tag-pill">Safari • Best: Feb – Jul</span>
+          <h3>26. Yala National Park</h3>
+          <p>Premier coastal wildlife reserve known for jeep safaris to spot leopards, elephants, and sloth bears.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="C:\Users\Wafa\OneDrive\Desktop\HNDIT\Sem-1-project\DEH-IT-2026-F-059-Discover-Sri-Lanka-Website\Images\wilpattu..jpg" alt="Wilpattu National Park">
+        <div class="dest-card-body">
+          <span class="tag-pill">Willus • Best: Feb – Oct</span>
+          <h3>27. Wilpattu National Park</h3>
+          <p>Largest national park in Sri Lanka, famous for natural sand-rimmed lakes (willus) and forest safaris.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/udawalawe-des.jpg" alt="Udawalawe National Park">
+        <div class="dest-card-body">
+          <span class="tag-pill">Elephant Haven • Best: Year-Round</span>
+          <h3>28. Udawalawe National Park</h3>
+          <p>Open grasslands around Udawalawe Reservoir offering frequent sightings of wild Asian elephant herds.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/minneriya.jpg" alt="Minneriya National Park">
+        <div class="dest-card-body">
+          <span class="tag-pill">The Gathering • Best: Jul – Oct</span>
+          <h3>29. Minneriya National Park</h3>
+          <p>Renowned for seasonal elephant gatherings around the ancient Minneriya tank.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/sinharaja-des.jpg" alt="Sinharaja Forest Reserve">
+        <div class="dest-card-body">
+          <span class="tag-pill">UNESCO Rainforest • Best: Jan – Apr</span>
+          <h3>30. Sinharaja Forest Reserve</h3>
+          <p>Biodiversity hotspot and tropical rainforest ideal for guided treks and endemic birdwatching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. CITIES & UNIQUE PLACES ================= -->
+  <section class="section-sand" id="cities">
+    <span class="eyebrow">Category 05</span>
+    <h2 class="heading-lg">5. Cities & Unique Places to Explore</h2>
+    <p style="color: var(--text-muted); margin-bottom: 2.2rem; max-width: 720px;">
+      From modern skylines and historic mosques to northern kovils, coral islands, and coastal landmarks.
+    </p>
+
+    <div class="cards-grid-3">
+      <div class="dest-card">
+        <img src="Images/Colombo.jfif" alt="Colombo">
+        <div class="dest-card-body">
+          <span class="tag-pill">Commercial Capital • Year-Round</span>
+          <h3>31. Colombo</h3>
+          <p>Coastal capital blending Lotus Tower, Galle Face Green sunsets, markets, and dining.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/red-mosque.jpg" alt="Jami Ul-Alfar Mosque (Red Mosque)">
+        <div class="dest-card-body">
+          <span class="tag-pill">Pettah, Colombo • Year-Round</span>
+          <h3>32. Red Mosque (Jami Ul-Alfar)</h3>
+          <p>Iconic red-and-white striped historic mosque in Pettah, celebrated for its distinctive Indo-Saracenic architecture.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Jaffna.jfif" alt="Jaffna">
+        <div class="dest-card-body">
+          <span class="tag-pill">Northern Heritage • Best: Jan – Sep</span>
+          <h3>33. Jaffna</h3>
+          <p>Cultural hub of northern Sri Lanka known for historic forts, islands, and distinct cuisine.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/nallur-kovil.jpg" alt="Nallur Kandaswamy Kovil">
+        <div class="dest-card-body">
+          <span class="tag-pill">Jaffna • Best: Jan – Sep</span>
+          <h3>34. Nallur Kandaswamy Kovil</h3>
+          <p>Prominent Hindu temple in Jaffna famous for its golden gopuram and annual festival.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/delft-island.jpg" alt="Delft Island">
+        <div class="dest-card-body">
+          <span class="tag-pill">Jaffna • Best: Feb – Sep</span>
+          <h3>35. Delft Island</h3>
+          <p>Remote coral island off Jaffna known for wild ponies, baobab remnants, and coastal ruins.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/baobab-tree.jpg" alt="Mannar Baobab Tree">
+        <div class="dest-card-body">
+          <span class="tag-pill">Mannar • Best: Feb – Sep</span>
+          <h3>36. Baobab Tree</h3>
+          <p>Ancient, thick-trunked landmark tree in Mannar reflecting centuries of maritime history.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/adams-bridge.jpg" alt="Adam's Bridge">
+        <div class="dest-card-body">
+          <span class="tag-pill">Mannar • Best: Feb – Sep</span>
+          <h3>37. Adam's Bridge</h3>
+          <p>Chain of shoals and sandbanks linking Mannar Island toward southern India.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Trincomalee.jfif" alt="Trincomalee">
+        <div class="dest-card-body">
+          <span class="tag-pill">Natural Harbour • Best: May – Sep</span>
+          <h3>38. Trincomalee</h3>
+          <p>Deep-water harbour city home to Koneswaram Temple, hot springs, and eastern beaches.</p>
+        </div>
+      </div>
+
+      <div class="dest-card">
+        <img src="Images/Kitulgala-des.jfif" alt="Kitulgala">
+        <div class="dest-card-body">
+          <span class="tag-pill">Adventure Hub • Best: Jan – Apr</span>
+          <h3>39. Kitulgala</h3>
+          <p>Rainforest town along the Kelani River popular for white-water rafting and jungle trails.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>DISCOVER SRI LANKA</h4>
+        <p style="font-size: 0.86rem;">A clean, responsive static tourism guide created for HNDIT at SLIATE (ATI Dehiwala).</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Travel Guide</h4>
+        <ul>
+          <li><a href="food-culture.html">Food & Culture</a></li>
+          <li><a href="travel-tips.html">Travel Tips</a></li>
+          <li><a href="about.html">About Us & Map</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Discover Sri Lanka
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Sri Lanka | About Us</title>
+  <link rel="stylesheet" href="project-style.css">
+</head>
+<body>
+
+	<input type="checkbox" id="logo-zoom-toggle" class="logo-zoom-toggle">
+
+<div class="logo-zoom-overlay">
+  <label for="logo-zoom-toggle" class="logo-zoom-backdrop" aria-label="Close"></label>
+
+  <div class="logo-zoom-stage">
+    <label for="logo-zoom-toggle" class="logo-zoom-close" aria-label="Close">×</label>
+    <img src="../DEH-IT-2026-F-059-Discover-Sri-Lanka-Website/Images/web-logo-image.png" alt="Discover Sri Lanka Full Logo">
+    <p>DISCOVER SRI LANKA</p>
+  </div>
+</div>
+
+  <!-- Shared Navigation -->
+  <nav class="navbar">
+    <label for="logo-zoom-toggle" class="logo" title="Click to view full logo">
+      <img src="../DEH-IT-2026-F-059-Discover-Sri-Lanka-Website/Images/web-logo-image.png" alt="Discover Sri Lanka Logo">
+      <span>DISCOVER <b>SRI LANKA</b></span>
+    </label>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="experiences.html" >Experiences</a></li>
+      <li><a href="food-culture.html">Food & Culture</a></li>
+      <li><a href="travel-tips.html">Travel Tips</a></li>
+      <li><a href="about.html" class="active">About Us</a></li>
+    </ul>
+    <a href="about.html" class="btn-gold">Explore Map →</a>
+  </nav>
+
+  <!-- Sub-page Banner -->
+  <header class="sub-banner">
+    <span>Our Story & Island Map</span>
+    <h1>About Discover Sri Lanka</h1>
+    <p>Promoting Sri Lankan tourism with clean, reliable, and mobile-friendly travel information in one place.</p>
+  </header>
+
+  <!-- 1. Mission & Vision Section -->
+  <section class="section-cream">
+    <div style="text-align: center; max-width: 680px; margin: 0 auto 2.5rem;">
+      <span class="eyebrow">Who We Are</span>
+      <h2 class="heading-lg">Our Mission & Vision</h2>
+    </div>
+
+    <div class="split-grid">
+      <!-- Mission Card -->
+      <div class="dest-card" style="padding: 2.2rem; border-top: 4px solid var(--sky-bright);">
+        <span class="tag-pill">Our Mission</span>
+        <h3>Simplifying Sri Lanka Travel</h3>
+        <p style="margin-top: 0.8rem;">
+          Travel information about Sri Lanka is often scattered across outdated websites that are hard to read on phones. Our mission is to bring destinations, cultural etiquette, authentic cuisine, and seasonal travel tips together into one clean, fast, and user-friendly guide so visitors can plan their trip effortlessly.
+        </p>
+      </div>
+
+      <!-- Vision Card -->
+      <div class="dest-card" style="padding: 2.2rem; border-top: 4px solid var(--ocean-mid);">
+        <span class="tag-pill">Our Vision</span>
+        <h3>Inspiring Global & Local Explorers</h3>
+        <p style="margin-top: 0.8rem;">
+          Our vision is to become a trusted digital gateway that showcases Sri Lanka's natural beauty, living heritage, and warm hospitality to travelers worldwide — and to grow into a full-featured interactive travel platform in the future.
+        </p>
+      </div>
+    </div>
+
+    <!-- Academic Project & Blogger Banner -->
+    <div class="cta-scenic" style="border-radius: 16px; margin-top: 3rem; padding: 2.8rem;">
+      <div style="max-width: 560px;">
+        <span class="eyebrow">HNDIT Project • SLIATE (ATI Dehiwala)</span>
+        <h2 style="font-size: 2.1rem; margin-bottom: 0.5rem;">Visit Our Project Blog on Blogger</h2>
+        <p style="color: rgba(255,255,255,0.88); font-size: 0.92rem;">
+          Built purely with HTML5 & CSS3. Follow our project updates and leave your visitor reviews on our official Blogger site!
+        </p>
+      </div>
+      <!-- Replace #reviews with your Blogger link once published -->
+      <a href="#reviews" class="btn-gold">Blogger Page (Coming Soon) →</a>
+    </div>
+  </section>
+
+  <!-- 2. Interactive Custom Sri Lanka Map + Search Bar -->
+  <section class="section-sand" id="map">
+    <div style="text-align: center; max-width: 720px; margin: 0 auto 1.8rem;">
+      <span class="eyebrow">Island Geography & Navigation</span>
+      <h2 class="heading-lg">Explore Sri Lanka Map</h2>
+      <p style="color: var(--text-muted);">
+        Click the search icon inside the map top bar or click any pin on our custom Sri Lanka map to view destination details.
+      </p>
+    </div>
+
+    <!-- Map Search Bar with Destinations Suggestions First -->
+    <form id="mapSearchForm" action="https://www.google.com/maps/search/" method="get" target="_blank" style="position: relative; max-width: 660px; margin: 0 auto 1.5rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
+      <input type="hidden" name="api" value="1">
+      <div style="position: relative; flex: 1; min-width: 240px;">
+        <input
+          id="mapQueryInput"
+          type="text"
+          name="query"
+          list="sl-destinations"
+          autocomplete="off"
+          placeholder="Search any place in Sri Lanka (e.g., Sigiriya, Ella, Mirissa)..."
+          required
+          style="width: 100%; padding: 0.85rem 1.3rem; border-radius: 50px; border: 1px solid var(--border-ice); font-size: 0.95rem; outline: none; background: var(--white);">
+        <div id="destSuggestions" style="display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; background: var(--white); border: 1px solid var(--border-ice); border-radius: 14px; box-shadow: 0 12px 28px rgba(3, 43, 48, 0.16); max-height: 260px; overflow-y: auto; z-index: 50;"></div>
+      </div>
+
+      <datalist id="sl-destinations">
+        <option value="Sigiriya Rock Fortress, Sri Lanka"></option>
+        <option value="Dambulla Cave Temple, Sri Lanka"></option>
+        <option value="Temple of the Tooth, Kandy, Sri Lanka"></option>
+        <option value="Anuradhapura, Sri Lanka"></option>
+        <option value="Polonnaruwa Ancient City, Sri Lanka"></option>
+        <option value="Yapahuwa Rock Fortress, Sri Lanka"></option>
+        <option value="Dambadeniya, Sri Lanka"></option>
+        <option value="Ella, Sri Lanka"></option>
+        <option value="Nuwara Eliya, Sri Lanka"></option>
+        <option value="Horton Plains, Sri Lanka"></option>
+        <option value="Ravana Falls, Sri Lanka"></option>
+        <option value="Diyaluma Falls, Sri Lanka"></option>
+        <option value="Bambarakanda Falls, Sri Lanka"></option>
+        <option value="Knuckles Mountain Range, Sri Lanka"></option>
+        <option value="Riverston, Sri Lanka"></option>
+        <option value="Ambuluwawa Tower, Gampola, Sri Lanka"></option>
+        <option value="Mirissa Beach, Sri Lanka"></option>
+        <option value="Unawatuna Beach, Sri Lanka"></option>
+        <option value="Galle Fort, Sri Lanka"></option>
+        <option value="Nilaveli Beach, Sri Lanka"></option>
+        <option value="Pasikudah Beach, Sri Lanka"></option>
+        <option value="Arugam Bay, Sri Lanka"></option>
+        <option value="Hiriketiya Beach, Sri Lanka"></option>
+        <option value="Tangalle Beach, Sri Lanka"></option>
+        <option value="Kalpitiya Beach, Sri Lanka"></option>
+        <option value="Yala National Park, Sri Lanka"></option>
+        <option value="Wilpattu National Park, Sri Lanka"></option>
+        <option value="Udawalawe National Park, Sri Lanka"></option>
+        <option value="Minneriya National Park, Sri Lanka"></option>
+        <option value="Sinharaja Forest Reserve, Sri Lanka"></option>
+        <option value="Colombo, Sri Lanka"></option>
+        <option value="Jami Ul-Alfar Mosque (Red Mosque), Colombo, Sri Lanka"></option>
+        <option value="Jaffna, Sri Lanka"></option>
+        <option value="Nallur Kandaswamy Kovil, Jaffna, Sri Lanka"></option>
+        <option value="Delft Island, Sri Lanka"></option>
+        <option value="Baobab Tree, Mannar, Sri Lanka"></option>
+        <option value="Adam's Bridge, Mannar, Sri Lanka"></option>
+        <option value="Trincomalee, Sri Lanka"></option>
+        <option value="Kitulgala, Sri Lanka"></option>
+      </datalist>
+
+      <button type="submit" class="btn-gold" style="border: none; cursor: pointer;">Search Map 🔍</button>
+    </form>
+
+    <!-- Your Custom Google My Maps Embed -->
+    <iframe
+      class="map-frame"
+      style="height: 500px; border: 0;"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4047293.67545221!2d78.06382651180819!3d7.84943418909971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593cf65a1e9d%3A0xe13da4b400e2d38c!2sSri%20Lanka!5e0!3m2!1sen!2slk!4v1798620687621!5m2!1sen!2slk"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <!-- 3. Visitor & Blogger Reviews -->
+  <section class="section-ocean" id="reviews">
+    <div style="text-align: center; max-width: 650px; margin: 0 auto 2.5rem;">
+      <span class="eyebrow">Community Feedback</span>
+      <h2 class="heading-lg">Visitor & Blogger Reviews</h2>
+      <p style="color: rgba(255,255,255,0.82);">Read what travelers and fellow students say about Discover Sri Lanka.</p>
+    </div>
+
+    <div class="cards-grid-3">
+      <div class="glass-panel" style="max-width: 100%;">
+        <div style="color: #80ED99; font-size: 1.1rem; margin-bottom: 0.5rem;">★★★★★</div>
+        <p style="font-size: 0.92rem; color: rgba(255,255,255,0.92);">
+          "Grouping all 20 destinations by category with an interactive custom Sri Lanka map makes trip planning effortless!"
+        </p>
+        <p style="margin-top: 1rem; font-weight: 600; color: var(--sky-accent);">— Traveler Review (via Blogger)</p>
+      </div>
+
+      <div class="glass-panel" style="max-width: 100%;">
+        <div style="color: #80ED99; font-size: 1.1rem; margin-bottom: 0.5rem;">★★★★★</div>
+        <p style="font-size: 0.92rem; color: rgba(255,255,255,0.92);">
+          "The ocean-teal theme, 12-month weather calendar, and interactive packing checklist look like a real travel portal."
+        </p>
+        <p style="margin-top: 1rem; font-weight: 600; color: var(--sky-accent);">— HNDIT Peer Feedback</p>
+      </div>
+
+      <div class="glass-panel" style="max-width: 100%;">
+        <div style="color: #80ED99; font-size: 1.1rem; margin-bottom: 0.5rem;">★★★★★</div>
+        <p style="font-size: 0.92rem; color: rgba(255,255,255,0.92);">
+          "Very clean layout on both phone and laptop. The Food & Culture etiquette section is super helpful for first-time visitors."
+        </p>
+        <p style="margin-top: 1rem; font-weight: 600; color: var(--sky-accent);">— Visitor Review</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>DISCOVER SRI LANKA</h4>
+        <p style="font-size: 0.86rem;">Your guide to beaches, mountains, tea country, wildlife and culture on the island.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="food-culture.html">Food & Culture</a></li>
+          <li><a href="travel-tips.html">Travel Tips</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Email: travel@discoversrilanka.example</li>
+          <li>Phone: 0712345689</li>
+          <li>Puttalam, Sri Lanka</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Discover Sri Lanka
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const input = document.getElementById("mapQueryInput");
+      const box = document.getElementById("destSuggestions");
+      const places = Array.from(document.querySelectorAll("#sl-destinations option")).map(o => o.value);
+
+      function renderSuggestions(query) {
+        const q = query.trim().toLowerCase();
+        const matches = q
+          ? places.filter(p => p.toLowerCase().includes(q)).slice(0, 8)
+          : places.slice(0, 8);
+
+        if (!matches.length) {
+          box.style.display = "none";
+          return;
+        }
+
+        box.innerHTML = matches.map((place, idx) => `
+          <button type="button" data-place="${place.replace(/"/g, """)}"
+            style="width:100%; text-align:left; padding:0.7rem 1rem; border:none; border-bottom:1px solid var(--border-ice); background:${idx === 0 ? "var(--ice-bg)" : "var(--white)"}; color:var(--ocean-midnight); font-size:0.9rem; cursor:pointer; display:flex; justify-content:space-between; align-items:center;">
+            <span>${place}</span>
+            ${idx === 0 ? '<span style="font-size:0.72rem; font-weight:700; color:var(--ocean-mid);">1st Match</span>' : ""}
+          </button>
+        `).join("");
+
+        box.style.display = "block";
+      }
+
+      input.addEventListener("focus", () => renderSuggestions(input.value));
+      input.addEventListener("input", () => renderSuggestions(input.value));
+
+      box.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-place]");
+        if (!btn) return;
+        input.value = btn.dataset.place;
+        box.style.display = "none";
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest("#mapSearchForm")) {
+          box.style.display = "none";
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

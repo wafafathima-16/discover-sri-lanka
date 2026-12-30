@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="project-style.css">
+  <style>
+    /* Ensure hero mini-card images fill the card cleanly */
+    .hero-mini-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <input type="checkbox" id="logo-zoom-toggle" class="logo-zoom-toggle">
+
+  <div class="logo-zoom-overlay">
+    <label for="logo-zoom-toggle" class="logo-zoom-backdrop" aria-label="Close"></label>
+
+    <div class="logo-zoom-stage">
+      <label for="logo-zoom-toggle" class="logo-zoom-close" aria-label="Close">×</label>
+      <img src="Images/web-logo-image.png" alt="Discover Sri Lanka Full Logo">
+      <p>DISCOVER SRI LANKA</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-home">
+    <label for="logo-zoom-toggle" class="logo" title="Click to view full logo">
+      <img src="Images/web-logo-image.png" alt="Discover Sri Lanka Logo">
+      <span>DISCOVER <b>SRI LANKA</b></span>
+    </label>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="food-culture.html">Food & Culture</a></li>
+      <li><a href="travel-tips.html">Travel Tips</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+
+    <a href="about.html" class="btn-gold">Explore Map →</a>
+  </nav>
+
+  <!-- Section 1: Hero Banner + 4 Mini Destination Cards -->
+  <header class="hero">
+    <div class="hero-top">
+      <span class="hero-subtitle">Timeless Places. Unforgettable Journeys.</span>
+      <h1 class="hero-title">Explore Sri Lanka</h1>
+      <p class="hero-side-note">Culture • Wildlife • Beaches • Mist-Covered Hills</p>
+    </div>
+
+    <div class="hero-bottom-bar">
+      <a href="destinations.html#historical" class="hero-mini-card">
+        <img src="Images/sigiriya.jpg" alt="Sigiriya">
+        <div class="hero-mini-overlay">
+          <h4>Sigiriya</h4>
+          <span>Ancient Fortress</span>
+        </div>
+      </a>
+      <a href="destinations.html#historical" class="hero-mini-card">
+        <img src="Images/tooth-temple.jpg" alt="Kandy">
+        <div class="hero-mini-overlay">
+          <h4>Kandy</h4>
+          <span>Sacred Heritage</span>
+        </div>
+      </a>
+      <a href="destinations.html#beaches" class="hero-mini-card">
+        <img src="Images/mirissa.jpg" alt="Mirissa">
+        <div class="hero-mini-overlay">
+          <h4>Mirissa</h4>
+          <span>Golden Beaches</span>
+        </div>
+      </a>
+      <a href="destinations.html#nature" class="hero-mini-card">
+        <img src="Images/ella.jpg" alt="Ella">
+        <div class="hero-mini-overlay">
+          <h4>Ella</h4>
+          <span>Misty Highlands</span>
+        </div>
+      </a>
+      <div class="hero-cta-box">
+        <p>A journey through 20 iconic destinations.</p>
+        <a href="destinations.html" class="btn-gold">Start Exploring →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 2: Welcome / About the Island -->
+  <section class="section-cream">
+    <div class="split-grid">
+      <div>
+        <span class="eyebrow">Ayubowan • Welcome</span>
+        <h2 class="heading-lg">About Sri Lanka</h2>
+        <p style="color: var(--text-muted);">
+          Sri Lanka is more than a tropical island — it is an unforgettable tapestry of 2,500-year-old kingdoms, emerald tea plantations, thrilling leopard safaris, and warm coastal hospitality. Our guide brings scattered travel details together in one clean, easy-to-read space.
+        </p>
+        <div class="mini-features">
+          <div class="mini-feat-item"><span>✦</span> 6 Travel Categories</div>
+          <div class="mini-feat-item"><span>✦</span> 20 Iconic Places</div>
+          <div class="mini-feat-item"><span>✦</span> Authentic Food Guides</div>
+          <div class="mini-feat-item"><span>✦</span> Mobile-Friendly Layout</div>
+        </div>
+      </div>
+      <div class="featured-visual">
+        <p class="script-quote">"Different landscapes,<br>One incredible island."</p>
+        <img src="Images/abt-image-home.jpg" alt="Sri-Lanka">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: 6 Signature Travel Categories Timeline -->
+  <section class="section-ocean">
+    <div class="timeline-grid">
+      <div>
+        <span class="eyebrow">The Highlights</span>
+        <h2 class="heading-lg">6 Signature Travel Categories</h2>
+        <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.8rem;">
+          Explore Sri Lanka across six diverse themes — from ancient rock citadels and misty hill stations to golden beaches, leopard safaris, living culture, and river adventures.
+        </p>
+        <a href="destinations.html" class="btn-gold">Explore All 20 Places →</a>
+        <p class="script-quote" style="color: #80ED99; margin-top: 2.5rem;">
+          "One Island,<br>A Million Memories."
+        </p>
+      </div>
+
+      <div class="timeline-list">
+        <!-- 1. Historical -->
+        <div class="timeline-item">
+          <div>
+            <h3>1. Historical</h3>
+            <p>Step back over 2,500 years to explore royal Lion Rock fortresses, towering ancient stupas, and medieval kingdom ruins.</p>
+          </div>
+          <img src="Images/Sigiriya & Anuradhapura-home.jpg" alt="Historical Sri Lanka">
+          <small>e.g. Sigiriya, Anuradhapura, Polonnaruwa</small>
+        </div>
+
+        <!-- 2. Nature -->
+        <div class="timeline-item">
+          <div>
+            <h3>2. Nature</h3>
+            <p>Unwind in cool misty hill stations surrounded by emerald tea plantations, cascading waterfalls, and World's End viewpoints.</p>
+          </div>
+          <img src="Images/Kandy to Ella Train-home.jpg" alt="Nature in Sri Lanka">
+          <small>e.g. Ella, Nuwara Eliya, Horton Plains</small>
+        </div>
+
+        <!-- 3. Beaches -->
+        <div class="timeline-item">
+          <div>
+            <h3>3. Beaches</h3>
+            <p>Relax on palm-fringed golden bays, snorkel over vibrant coral reefs, and spot blue whales along the Indian Ocean coast.</p>
+          </div>
+          <img src="Images/Galle Fort & Mirissa-home.jpg" alt="Beaches in Sri Lanka">
+          <small>e.g. Mirissa, Unawatuna, Nilaveli</small>
+        </div>
+
+        <!-- 4. Wildlife -->
+        <div class="timeline-item">
+          <div>
+            <h3>4. Wildlife</h3>
+            <p>Embark on thrilling 4x4 jeep safaris to witness elusive wild leopards, large herds of Asian elephants, and exotic birds.</p>
+          </div>
+          <img src="Images/Wildlife-home.jfif" alt="Wildlife in Sri Lanka">
+          <small>e.g. Yala, Udawalawe, Minneriya</small>
+        </div>
+
+        <!-- 5. Culture -->
+        <div class="timeline-item">
+          <div>
+            <h3>5. Culture</h3>
+            <p>Experience sacred Buddhist and Hindu temples, ancient cave murals, traditional dance, and warm island hospitality.</p>
+          </div>
+          <img src="Images/culture.jpg" alt="Culture in Sri Lanka">
+          <small>e.g. Kandy, Jaffna, Dambulla</small>
+        </div>
+
+        <!-- 6. Adventure -->
+        <div class="timeline-item">
+          <div>
+            <h3>6. Adventure</h3>
+            <p>Get your adrenaline pumping with white-water rafting, scenic mountain treks, and world-class east-coast surfing waves.</p>
+          </div>
+          <img src="Images/adventure-home-1.jpg" alt="Adventure in Sri Lanka">
+          <small>e.g. Kitulgala, Ella, Arugam Bay</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: What Do You Want To Do? -->
+  <section class="section-sand">
+    <div style="text-align: center; max-width: 650px; margin: 0 auto;">
+      <span class="eyebrow">Plan Your Journey</span>
+      <h2 class="heading-lg">What Do You Want To Do?</h2>
+    </div>
+
+    <div class="box-grid-4">
+      <a href="destinations.html" class="photo-action-card" style="background-image: url('Images/explore.jpg');">
+        <div class="photo-card-content">
+          <div class="icon-badge">⛰</div>
+          <h3>Explore Places</h3>
+          <p>Compare 20 top destinations with photos and best months to visit.</p>
+          <span class="card-arrow">Explore →</span>
+        </div>
+      </a>
+
+      <a href="experiences.html" class="photo-action-card" style="background-image: url('Images/adventures.jpg');">
+        <div class="photo-card-content">
+          <div class="icon-badge">★</div>
+          <h3>Adventures</h3>
+          <p>Discover safaris, surf beaches, mountain hikes, and train routes.</p>
+          <span class="card-arrow">Discover →</span>
+        </div>
+      </a>
+
+      <a href="food-culture.html" class="photo-action-card" style="background-image: url('Images/Sri lanka food.jfif');">
+        <div class="photo-card-content">
+          <div class="icon-badge">♨</div>
+          <h3>Food & Culture</h3>
+          <p>Taste rice & curry, hoppers, kottu, and learn temple etiquette.</p>
+          <span class="card-arrow">Taste & Learn →</span>
+        </div>
+      </a>
+
+      <a href="travel-tips.html" class="photo-action-card" style="background-image: url('Images/travel-tips.jpg');">
+        <div class="photo-card-content">
+          <div class="icon-badge">✓</div>
+          <h3>Travel Tips</h3>
+          <p>Check monsoon seasons, transport info, and our packing checklist.</p>
+          <span class="card-arrow">Read Tips →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Section 5: Bottom Scenic Banner + Footer -->
+  <section class="cta-scenic">
+    <div style="max-width: 520px;">
+      <span class="eyebrow">Start Planning Today</span>
+      <h2 class="heading-lg">Ready to Explore Sri Lanka?</h2>
+      <p style="color: rgba(255,255,255,0.85);">
+        View the interactive island map, read traveler feedback on our Blogger page, and organize your dream itinerary.
+      </p>
+    </div>
+    <div class="glass-panel">
+      <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Visit Our Project Blog & Map</h3>
+      <p style="font-size: 0.88rem; color: rgba(255,255,255,0.8); margin-bottom: 1.2rem;">
+        Check out our Sri Lanka interactive Google Map and reader reviews on Blogger.
+      </p>
+      <a href="about.html" class="btn-gold">Go to About Us & Map →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>DISCOVER SRI LANKA</h4>
+        <p style="font-size: 0.86rem;">A clean, responsive static tourism guide created for HNDIT at SLIATE (ATI Dehiwala).</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Travel Guide</h4>
+        <ul>
+          <li><a href="food-culture.html">Food & Culture</a></li>
+          <li><a href="travel-tips.html">Travel Tips</a></li>
+          <li><a href="about.html">About Us & Map</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Discover Sri Lanka
+    </div>
+  </footer>
+
+</body>
+</html>

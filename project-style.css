@@ -1,0 +1,1122 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --ocean-midnight: #032B30;
+  --ocean-deep: #06424A;
+  --ocean-mid: #0B6E75;
+  --sky-accent: #2EC4B6;
+  --sky-bright: #0F969C;
+  --emerald-mint: #52B788;
+  --ice-bg: #EFF9F8;
+  --ice-alt: #DDF3F0;
+  --text-dark: #0A2529;
+  --text-muted: #426368;
+  --border-ice: #B5E2DC;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--ice-bg);
+  color: var(--text-dark);
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: rgba(3, 43, 48, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.85rem 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(46, 196, 182, 0.25);
+}
+
+.navbar-home {
+  position: absolute;
+  width: 100%;
+  background: linear-gradient(to bottom, rgba(3, 43, 48, 0.88), transparent);
+  border-bottom: none;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.logo img {
+  height: 52px;
+  width: 52px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--sky-accent);
+  box-shadow: 0 4px 12px rgba(46, 196, 182, 0.35);
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.logo:hover img {
+  transform: scale(1.06);
+}
+
+.logo b {
+  color: var(--sky-accent);
+}
+
+/* ================= LOGO ZOOM (CSS ONLY) ================= */
+.logo-zoom-toggle {
+  display: none;
+}
+
+.logo-zoom-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.logo-zoom-toggle:checked ~ .logo-zoom-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-zoom-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 28, 32, 0.88);
+  cursor: zoom-out;
+}
+
+.logo-zoom-stage {
+  position: relative;
+  z-index: 2;
+  width: min(90vw, 440px);
+  max-height: 90vh;
+  margin: auto;
+  background: #032B30;
+  border: 2px solid var(--sky-accent);
+  border-radius: 28px;
+  padding: 2.75rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
+}
+
+.logo-zoom-stage img {
+  width: min(56vw, 240px);
+  height: min(56vw, 240px);
+  object-fit: contain;
+  border-radius: 50%;
+  background: #FFFFFF;
+  padding: 10px;
+  border: 3px solid #80ED99;
+  flex-shrink: 0;
+}
+
+.logo-zoom-stage p {
+  margin-top: 1.25rem;
+  color: var(--white);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+.logo-zoom-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  font-size: 1.7rem;
+  line-height: 34px;
+  text-align: center;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.logo-zoom-close:hover {
+  color: #80ED99;
+  transform: scale(1.12);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--sky-accent);
+  border-bottom: 2px solid var(--sky-accent);
+  padding-bottom: 3px;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #2EC4B6, #0B6E75);
+  color: var(--white);
+  padding: 0.65rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 15px rgba(11, 110, 117, 0.38);
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(46, 196, 182, 0.55);
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.7rem;
+  color: var(--sky-accent);
+  cursor: pointer;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  min-height: 95vh;
+  background:
+    linear-gradient(to bottom, rgba(3, 43, 48, 0.5) 0%, rgba(6, 66, 74, 0.2) 50%, rgba(3, 43, 48, 0.94) 100%),
+    url('../DEH-IT-2026-F-059-Discover-Sri-Lanka-Website/Images/beach-bg.jpg') center center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8.5rem 6% 3rem;
+  color: var(--white);
+}
+
+.hero-top {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.hero-subtitle {
+  font-size: 0.8rem;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: #80ED99;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #FFFFFF, #72EFDD, #80ED99);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-side-note {
+  font-size: 0.78rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
+  margin-top: 0.7rem;
+}
+
+.hero-bottom-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 1.1fr;
+  gap: 1.2rem;
+  align-items: end;
+  margin-top: 4rem;
+}
+
+.hero-mini-card {
+  position: relative;
+  height: 185px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(46, 196, 182, 0.4);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s;
+}
+
+.hero-mini-card:hover {
+  transform: translateY(-6px);
+  border-color: #80ED99;
+}
+
+.dest-card img {
+  width: 100%;
+  height: 260px;          
+  object-fit: contain;    
+  background: #f3f6f8;    
+  display: block;
+}
+
+.hero-mini-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(3, 43, 48, 0.92), transparent 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1rem;
+}
+
+.hero-mini-overlay h4 {
+  font-size: 1.35rem;
+}
+
+.hero-mini-overlay span {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--sky-accent);
+}
+
+.hero-cta-box p {
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* ================= SUB-PAGE BANNER ================= */
+.sub-banner {
+  position: relative;
+  overflow: hidden;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  padding: 5.5rem 6% 4rem;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(3, 43, 48, 0.72) 0%,
+      rgba(6, 66, 74, 0.42) 52%,
+      rgba(3, 43, 48, 0.86) 100%
+    ),
+    url('../DEH-IT-2026-F-059-Discover-Sri-Lanka-Website/Images/beach-bg.jpg') center center / cover no-repeat;
+}
+
+.sub-banner span {
+  position: relative;
+  z-index: 2;
+  color: #80ED99;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.sub-banner h1 {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+  margin: 0.45rem 0;
+  letter-spacing: 1.5px;
+  background: linear-gradient(90deg, #FFFFFF, #72EFDD, #80ED99);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.45));
+}
+
+.sub-banner p {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  margin: 0 auto 1.4rem;
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.sub-banner a,
+.sub-banner .pill-btn {
+  position: relative;
+  z-index: 2;
+  background: rgba(3, 43, 48, 0.55);
+  border: 1px solid rgba(114, 239, 221, 0.55);
+  backdrop-filter: blur(8px);
+}
+
+/* ================= SECTIONS ================= */
+.section-cream {
+  padding: 5rem 6%;
+  background-color: var(--ice-bg);
+}
+
+.section-sand {
+  padding: 5rem 6%;
+  background-color: var(--ice-alt);
+}
+
+.section-ocean {
+  padding: 5rem 6%;
+  background: linear-gradient(135deg, var(--ocean-midnight), var(--ocean-deep));
+  color: var(--white);
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--sky-bright);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.section-ocean .eyebrow {
+  color: #80ED99;
+}
+
+.heading-lg {
+  font-size: 2.7rem;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.split-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.mini-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-ice);
+}
+
+.mini-feat-item {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ocean-deep);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mini-feat-item span {
+  color: var(--sky-bright);
+  font-size: 1.1rem;
+}
+
+.featured-visual img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 3px solid var(--white);
+  box-shadow: 0 15px 35px rgba(3, 43, 48, 0.16);
+}
+
+.script-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.45rem;
+  color: var(--ocean-mid);
+  margin-bottom: 0.8rem;
+  text-align: right;
+}
+
+/* Timeline Layout */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.timeline-list {
+  border-left: 1px dashed rgba(46, 196, 182, 0.55);
+  padding-left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 1.2rem;
+  align-items: center;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  background-color: #80ED99;
+  border-radius: 50%;
+  position: absolute;
+  left: -2.38rem;
+  top: 10px;
+  box-shadow: 0 0 10px var(--sky-accent);
+}
+
+.timeline-item small {
+  color: var(--sky-accent);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.timeline-item h3 {
+  font-size: 1.6rem;
+  margin: 0.2rem 0;
+}
+
+.timeline-item p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.timeline-item img {
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(46, 196, 182, 0.35);
+}
+
+/* Boxed Icon & Photo Cards */
+.box-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.2rem;
+}
+
+.photo-action-card {
+  position: relative;
+  height: 300px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  border: 1px solid rgba(46, 196, 182, 0.35);
+  box-shadow: 0 10px 25px rgba(3, 43, 48, 0.16);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.photo-action-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(3, 43, 48, 0.88) 0%, rgba(3, 43, 48, 0.32) 55%, transparent 100%);
+  z-index: 1;
+  transition: 0.35s ease;
+}
+
+.photo-action-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(11, 110, 117, 0.32);
+  border-color: #80ED99;
+}
+
+.photo-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 1.6rem;
+  color: var(--white);
+  width: 100%;
+}
+
+.icon-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(46, 196, 182, 0.25);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(128, 237, 153, 0.5);
+  color: #80ED99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 0.9rem;
+}
+
+.photo-card-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+  color: var(--white);
+}
+
+.photo-card-content p {
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 0.8rem;
+}
+
+.card-arrow {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #80ED99;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ================= UNIVERSAL BACKGROUND IMAGE CARDS & SECTIONS ================= */
+.bg-card {
+  position: relative;
+  min-height: 270px;
+  border-radius: 16px;
+  background-color: var(--ocean-deep);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  color: var(--white);
+  border: 1px solid rgba(46, 196, 182, 0.4);
+  box-shadow: 0 10px 25px rgba(3, 43, 48, 0.18);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.bg-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(3, 43, 48, 0.86) 0%,
+    rgba(3, 43, 48, 0.42) 52%,
+    rgba(3, 43, 48, 0.05) 100%
+  );
+  z-index: 1;
+  transition: 0.35s ease;
+}
+
+.bg-card:hover {
+  transform: translateY(-6px);
+  border-color: #80ED99;
+  box-shadow: 0 16px 32px rgba(11, 110, 117, 0.35);
+}
+
+.bg-card:hover::before {
+  background: linear-gradient(
+    to top,
+    rgba(3, 43, 48, 0.92) 0%,
+    rgba(3, 43, 48, 0.5) 58%,
+    rgba(3, 43, 48, 0.12) 100%
+  );
+}
+
+.bg-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.bg-card h3 {
+  color: var(--white);
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+.bg-card p {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 0.9rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+.bg-card .tag-pill {
+  background: rgba(3, 43, 48, 0.72);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(128, 237, 153, 0.55);
+  color: #80ED99;
+  width: fit-content;
+}
+
+.bg-section {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 5rem 6%;
+  color: var(--white);
+}
+
+.bg-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(3, 43, 48, 0.86), rgba(6, 66, 74, 0.76));
+  z-index: 1;
+}
+
+.bg-section > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Destination & Content Cards */
+.cards-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.dest-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-ice);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.dest-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(3, 43, 48, 0.14);
+}
+
+.dest-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.dest-card-body {
+  padding: 1.5rem;
+}
+
+.tag-pill {
+  display: inline-block;
+  background-color: var(--ice-alt);
+  color: var(--ocean-mid);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 0.6rem;
+}
+
+.dest-card-body h3 {
+  font-size: 1.55rem;
+  color: var(--ocean-midnight);
+  margin-bottom: 0.4rem;
+}
+
+.dest-card-body p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ================= 6 TRAVEL THEMES CARDS ================= */
+.theme-pill-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-ice);
+  border-left: 4px solid var(--sky-bright);
+  border-radius: 14px;
+  padding: 1.5rem;
+  display: block;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 18px rgba(3, 43, 48, 0.05);
+}
+
+.theme-pill-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--ocean-mid);
+  box-shadow: 0 12px 26px rgba(11, 110, 117, 0.14);
+}
+
+.theme-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--sky-bright);
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.theme-pill-card h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  color: var(--ocean-midnight);
+  margin-bottom: 0.4rem;
+}
+
+.theme-pill-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* ================= TRAVEL TIPS TABLE & SAFETY LIST ================= */
+.table-wrapper {
+  overflow-x: auto;
+  background: var(--white);
+  border-radius: 14px;
+  border: 1px solid var(--border-ice);
+  box-shadow: 0 8px 22px rgba(3, 43, 48, 0.08);
+}
+
+.tips-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tips-table th {
+  background-color: var(--ocean-midnight);
+  color: var(--white);
+  padding: 1rem 1.4rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.5px;
+}
+
+.tips-table td {
+  padding: 1rem 1.4rem;
+  border-bottom: 1px solid var(--border-ice);
+  font-size: 0.92rem;
+  color: var(--text-dark);
+}
+
+.tips-table tr:last-child td {
+  border-bottom: none;
+}
+
+.tips-table tr:hover td {
+  background-color: var(--ice-bg);
+}
+
+.safety-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.safety-list li {
+  position: relative;
+  padding-left: 1.8rem;
+  font-size: 0.96rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.safety-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #80ED99;
+  font-weight: bold;
+}
+
+/* ================= 12-MONTH SEASON CALENDAR ================= */
+.calendar-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  min-width: 680px;
+}
+
+.calendar-table th {
+  background-color: var(--ocean-midnight);
+  color: var(--white);
+  padding: 0.75rem 0.4rem;
+  font-size: 0.82rem;
+}
+
+.calendar-table th:first-child,
+.calendar-table td:first-child {
+  text-align: left;
+  padding-left: 1.2rem;
+  min-width: 175px;
+}
+
+.calendar-table td {
+  padding: 0.75rem 0.4rem;
+  border: 1px solid var(--border-ice);
+  font-size: 0.85rem;
+}
+
+.calendar-table td.best {
+  background-color: var(--sky-bright);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.calendar-table td.off {
+  background-color: var(--ice-bg);
+  color: var(--text-muted);
+}
+
+/* ================= ABOUT US LOCATION LINKS ================= */
+.location-links-list {
+  list-style: none;
+  margin-top: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.location-links-list a {
+  display: block;
+  padding: 0.55rem 0.85rem;
+  background-color: var(--ice-bg);
+  border: 1px solid var(--border-ice);
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ocean-deep);
+  transition: 0.25s ease;
+}
+
+.location-links-list a:hover {
+  background-color: var(--ocean-mid);
+  color: var(--white);
+  border-color: var(--ocean-mid);
+  transform: translateX(4px);
+}
+
+/* Bottom CTA Banner + Dark Footer */
+.cta-scenic {
+  background:
+    linear-gradient(to right, rgba(3, 43, 48, 0.92), rgba(11, 110, 117, 0.78)),
+    url('../DEH-IT-2026-F-059-Discover-Sri-Lanka-Website/Images/beach-bg.jpg') center / cover no-repeat;
+  padding: 4.5rem 6%;
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.glass-panel {
+  background: rgba(3, 43, 48, 0.68);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(46, 196, 182, 0.45);
+  padding: 1.8rem;
+  border-radius: 16px;
+  max-width: 420px;
+}
+
+footer {
+  background-color: #021C20;
+  color: rgba(255, 255, 255, 0.78);
+  padding: 3.5rem 6% 1.5rem;
+  border-top: 1px solid rgba(46, 196, 182, 0.22);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+footer h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  color: var(--white);
+  margin-bottom: 0.8rem;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer ul li {
+  margin-bottom: 0.45rem;
+  font-size: 0.88rem;
+}
+
+footer ul li a:hover {
+  color: var(--sky-accent);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.82rem;
+}
+
+/* Map & Checklist */
+.map-frame {
+  width: 100%;
+  height: 380px;
+  border: 2px solid var(--border-ice);
+  border-radius: 14px;
+}
+
+.checklist-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--white);
+  border: 1px solid var(--border-ice);
+  padding: 0.9rem 1.2rem;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+  cursor: pointer;
+}
+
+.checklist-box input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ocean-mid);
+}
+
+.checklist-box input:checked + span {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+/* ================= INTERACTIVE SRI LANKA MAP ================= */
+#sriLankaMap {
+  width: 100%;
+  height: 560px;
+  border: 2px solid var(--border-ice);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(3, 43, 48, 0.12);
+  z-index: 1;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.map-legend span {
+  background: var(--white);
+  border: 1px solid var(--border-ice);
+  border-radius: 30px;
+  padding: 8px 14px;
+  color: var(--ocean-deep);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.map-pin {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  font-size: 19px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 960px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--ocean-midnight);
+    flex-direction: column;
+    padding: 1.5rem 6%;
+    display: none;
+  }
+
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-bottom-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split-grid,
+  .timeline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  #sriLankaMap {
+    height: 420px;
+  }
+
+  .map-legend span {
+    font-size: 0.75rem;
+  }
+}

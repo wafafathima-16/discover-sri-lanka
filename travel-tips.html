@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Sri Lanka | Travel Tips</title>
+  <link rel="stylesheet" href="project-style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="logo-zoom-toggle" class="logo-zoom-toggle">
+
+  <div class="logo-zoom-overlay">
+    <label for="logo-zoom-toggle" class="logo-zoom-backdrop" aria-label="Close"></label>
+
+    <div class="logo-zoom-stage">
+      <label for="logo-zoom-toggle" class="logo-zoom-close" aria-label="Close">×</label>
+      <img src="Images/web-logo-image.png" alt="Discover Sri Lanka Full Logo">
+      <p>DISCOVER SRI LANKA</p>
+    </div>
+  </div>
+
+  <!-- Shared Navigation -->
+  <nav class="navbar">
+    <label for="logo-zoom-toggle" class="logo" title="Click to view full logo">
+      <img src="Images/web-logo-image.png" alt="Discover Sri Lanka Logo">
+      <span>DISCOVER <b>SRI LANKA</b></span>
+    </label>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="food-culture.html">Food & Culture</a></li>
+      <li><a href="travel-tips.html" class="active">Travel Tips</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <a href="about.html" class="btn-gold">Explore Map →</a>
+  </nav>
+
+  <!-- Sub-page Banner -->
+  <header class="sub-banner">
+    <span>Smart Travel Planning</span>
+    <h1>Travel Tips</h1>
+    <p>Season, transport, safety and packing — everything you need for a smooth journey across Sri Lanka.</p>
+  </header>
+
+  <!-- 1. Best Time to Visit (Table + 12-Month Visual Calendar) -->
+  <section class="section-cream">
+    <div style="max-width: 900px; margin: 0 auto;">
+      <span class="eyebrow">Weather & Monsoons</span>
+      <h2 class="heading-lg">Best Time to Visit</h2>
+      <p style="color: var(--text-muted); margin-bottom: 1.8rem;">
+        Sri Lanka has two monsoons, so the best coast depends on the month. Use this table to find the best months to visit each region:
+      </p>
+
+      <div class="table-wrapper">
+        <table class="tips-table">
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th>Best Months</th>
+              <th>Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>South and west coast</strong></td>
+              <td><span class="tag-pill" style="margin: 0;">December to March</span></td>
+              <td>Dry and sunny, calm sea</td>
+            </tr>
+            <tr>
+              <td><strong>East coast</strong></td>
+              <td><span class="tag-pill" style="margin: 0;">April to September</span></td>
+              <td>Dry season on this side</td>
+            </tr>
+            <tr>
+              <td><strong>Hill country</strong></td>
+              <td><span class="tag-pill" style="margin: 0;">January to April</span></td>
+              <td>Clear skies, cool weather</td>
+            </tr>
+            <tr>
+              <td><strong>Cultural Triangle</strong></td>
+              <td><span class="tag-pill" style="margin: 0;">January to September</span></td>
+              <td>Mostly dry, very hot in mid-year</td>
+            </tr>
+            <tr>
+              <td><strong>Yala National Park</strong></td>
+              <td><span class="tag-pill" style="margin: 0;">February to July</span></td>
+              <td>Animals gather at waterholes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 12-Month Visual Season Calendar -->
+      <div style="margin-top: 2.8rem;">
+        <h3 style="font-size: 1.75rem; color: var(--ocean-midnight); margin-bottom: 0.4rem;">Month-by-Month Region Calendar</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.2rem;">
+          <span style="display:inline-block; width:12px; height:12px; background:#0F969C; border-radius:3px; margin-right:6px;"></span>Best / Dry Season
+          <span style="display:inline-block; width:12px; height:12px; background:#EFF9F8; border:1px solid #B5E2DC; border-radius:3px; margin:0 6px 0 16px;"></span>Monsoon / Off-Peak
+        </p>
+
+        <div class="table-wrapper">
+          <table class="calendar-table">
+            <thead>
+              <tr>
+                <th>Region</th>
+                <th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th>
+                <th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>South & West Coast</strong></td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+                <td class="off">-</td><td class="off">-</td><td class="best">✓</td>
+              </tr>
+              <tr>
+                <td><strong>East Coast</strong></td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+              </tr>
+              <tr>
+                <td><strong>Hill Country</strong></td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="best">✓</td><td class="off">-</td><td class="off">-</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+              </tr>
+              <tr>
+                <td><strong>Cultural Triangle</strong></td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+              </tr>
+              <tr>
+                <td><strong>Yala National Park</strong></td>
+                <td class="off">-</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="best">✓</td><td class="best">✓</td><td class="best">✓</td>
+                <td class="best">✓</td><td class="off">-</td><td class="off">-</td>
+                <td class="off">-</td><td class="off">-</td><td class="off">-</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Getting Around (4 BG Image Cards) -->
+  <section class="section-sand">
+    <div style="text-align: center; max-width: 650px; margin: 0 auto;">
+      <span class="eyebrow">Transport Guide</span>
+      <h2 class="heading-lg">Getting Around</h2>
+    </div>
+
+    <div class="box-grid-4">
+      <div class="bg-card" style="background-image: url('Images/train.jpg');">
+        <span class="tag-pill">Scenic Rail</span>
+        <h3>Train</h3>
+        <p style="margin-top: 0.5rem;">Cheap and scenic. Good for Colombo, Kandy, Ella and Galle. Book reserved seats early.</p>
+      </div>
+
+      <div class="bg-card" style="background-image: url('Images/bus.jpg');">
+        <span class="tag-pill">Island-Wide</span>
+        <h3>Bus</h3>
+        <p style="margin-top: 0.5rem;">Reaches almost everywhere and is very cheap, but can be crowded.</p>
+      </div>
+
+      <div class="bg-card" style="background-image: url('Images/auto.jpg');">
+        <span class="tag-pill">City Rides</span>
+        <h3>Tuk-tuk and Taxi</h3>
+        <p style="margin-top: 0.5rem;">Agree the price before you start, or use a ride app in Colombo.</p>
+      </div>
+
+      <div class="bg-card" style="background-image: url('Images/car-driver.jpg');">
+        <span class="tag-pill">Private Comfort</span>
+        <h3>Car with Driver</h3>
+        <p style="margin-top: 0.5rem;">The easiest way to cover several regions in a short trip.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Staying Safe (Deep Teal Section) -->
+  <section class="section-ocean">
+    <div style="max-width: 850px; margin: 0 auto;">
+      <span class="eyebrow">Health & Precautions</span>
+      <h2 class="heading-lg">Staying Safe</h2>
+      <div class="glass-panel" style="max-width: 100%; margin-top: 1.5rem;">
+        <ul class="safety-list">
+          <li>Drink bottled or boiled water.</li>
+          <li>Keep copies of your passport and visa.</li>
+          <li>Take care in strong currents when swimming.</li>
+          <li>Keep a safe distance from wild animals, including temple monkeys.</li>
+          <li>Check government travel advice before you go.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Interactive Packing List (All 10 Items) -->
+  <section class="section-cream">
+    <div style="max-width: 780px; margin: 0 auto;">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <span class="eyebrow">Tick Items As You Pack Them</span>
+        <h2 class="heading-lg">Packing List</h2>
+      </div>
+
+      <div class="mini-features" style="border-top: none; margin-top: 0; padding-top: 0;">
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Light cotton clothes</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Modest clothes for temples</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Sunscreen and hat</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Insect repellent</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Light rain jacket</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Comfortable walking shoes</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Power adapter (Type D or G)</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Reusable water bottle</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Passport and ETA printout</span>
+        </label>
+
+        <label class="checklist-box">
+          <input type="checkbox">
+          <span>Travel insurance papers</span>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>DISCOVER SRI LANKA</h4>
+        <p style="font-size: 0.86rem;">Your guide to beaches, mountains, tea country, wildlife and culture on the island.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="food-culture.html">Food & Culture</a></li>
+          <li><a href="travel-tips.html">Travel Tips</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Email: travel@discoversrilanka.example</li>
+          <li>Phone: 0712345689</li>
+          <li>Puttalam, Sri Lanka</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Discover Sri Lanka    </div>
+  </footer>
+
+</body>
+</html>
